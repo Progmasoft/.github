@@ -8,7 +8,7 @@ What stays here:
 | Project | What it is | Status |
 | --- | --- | --- |
 | [Progmaweb](https://github.com/Progmasoft/progmaweb) | The site and account service of [progmasoft.com](https://progmasoft.com/). | Maintained |
-| [globmatch](https://github.com/Progmasoft/globmatch) | A glob matching library for C99 in one header, and its command-line tool. | Maintained |
+| [globmatch](https://github.com/Progmasoft/globmatch) | A glob matching library for C99 in one header, and its command-line tool. | Security fixes only, until December 2028 |
 | [PMP licenses](https://github.com/Progmasoft?q=pmp-&type=source) | The texts of the Progmasoft Public licenses. | Published |
 | [Progmasoft Patent Grant](https://github.com/Progmasoft/patent-grants) | A patent license that works beside any copyright license. | Published |
 | [Ariane](https://github.com/Progmasoft/ariane) | The diagnostics of Ariadne through a C API. | Archived |
